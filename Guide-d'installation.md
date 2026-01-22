@@ -46,7 +46,6 @@ sudo swapon /swapfile
 ```
 #### Sur Ordianteur : Arduino IDE ou PlatformIO avec les gestionnaires de cartes ESP32 installés.
  
----
 ## 3.2. Configuration des ESP32
 
 La communication entre les capteurs et la passerelle utilise le protocole ESP-NOW, minimisant la consommation énergétique.
@@ -81,7 +80,7 @@ SIR_Monitore_ta_verdure/firmware-sensors/
 ```bash
 SIR_Monitore_ta_verdure/simulation/firmware-sensors-fake/
 ```
----
+
 ## 3.3. Configuration du Hub (Raspberry Pi)
 
 Le Raspberry Pi centralise l'intelligence du système via une architecture en micro-services.
