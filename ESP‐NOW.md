@@ -10,16 +10,12 @@ Le système utilise une **topologie en étoile**, optimisée pour la collecte de
 * **Gateway (Passerelle) :** un ESP32 central configuré en mode récepteur. Il écoute les messages entrants, valide l'intégrité des trames et les transmet au Raspberry Pi via une liaison série (UART).
 <img width="480" height="310" alt="topologie esp-now" src="https://github.com/user-attachments/assets/08ff73bd-5840-48b5-9450-69bbff61130c" />
 
----
-
 ## 5.2. Détails techniques ESP-NOW
 
 Le protocole **ESP-NOW** a été choisi pour remplacer le Wi-Fi traditionnel pour plusieurs raisons :
 1.  **Vitesse :** connexion quasi instantanée (pas de handshake TCP/IP ou d'attribution IP).
 2.  **Consommation :** réduction drastique du temps d'éveil de la radio.
 3.  **Indépendance :** le système fonctionne sans routeur Wi-Fi, les appareils communiquent directement via leurs adresses MAC.
-
----
 
 ## 5.3. Structure de la trame
 
@@ -46,8 +42,6 @@ typedef struct struct_message {
 | **hum / mois**| `uint8_t` | 1 octet | Suffisant pour des valeurs de 0 à 100%. |
 | **light** | `uint`| 4 octets | Compromis idéal entre précision et taille de trame. |
 | **battery** | `bool` | 2 octets | Indicateur binaire simple pour la maintenance. |
-
----
 
 ## 5.4. Gestion de l'énergie
 
