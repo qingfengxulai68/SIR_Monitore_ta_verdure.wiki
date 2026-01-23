@@ -1,15 +1,15 @@
-#Liste de matériels
+# Liste de matériels
 Le tableau ci-dessous récapitule les principaux composants matériels utilisés dans notre projet. 
 <img width="797" height="1833" alt="image" src="https://github.com/user-attachments/assets/ceda6fd1-630a-4206-9626-d3edc18126c4" />
-#Câblage
-##Schéma du Nœud Capteur
+# Câblage
+## Schéma du Nœud Capteur
 Le schéma ci-dessous illustre le câblage du nœud capteur basé sur un ESP32.
 Il montre les connexions entre le microcontrôleur, les capteurs.
 <img width="1279" height="765" alt="屏幕截图 2026-01-22 225533" src="https://github.com/user-attachments/assets/fe828a4a-6acd-47d6-9ef3-2a034225fcad" />
-##Schéma de la Passerelle
+## Schéma de la Passerelle
 Le schéma suivant présente la connexion entre l’ESP32 configuré en tant que passerelle et le Raspberry Pi 3.
 <img width="1151" height="543" alt="schema_passerelle" src="https://github.com/user-attachments/assets/a8ebbc13-bdc4-44c0-bf30-99c9a8b80c03" />
-#Alimentation
+# Alimentation
 L’alimentation des nœuds capteurs est assurée par une batterie lithium-ion 18650 associée à un module Battery Expansion Shield 18650 V3.
 Ce shield permet à la fois l’alimentation du microcontrôleur ESP32 et la gestion de la charge de la batterie.
 
