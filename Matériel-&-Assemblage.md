@@ -8,7 +8,7 @@ Il montre les connexions entre le microcontrôleur, les capteurs.
 <img width="50%" height="50%" alt="屏幕截图 2026-01-22 225533" src="https://github.com/user-attachments/assets/fe828a4a-6acd-47d6-9ef3-2a034225fcad" />
 ## Schéma de la Passerelle
 Le schéma suivant présente la connexion entre l’ESP32 configuré en tant que passerelle et le Raspberry Pi 3.
-<img width="50%" height="50%" alt="schema_passerelle" src="https://github.com/user-attachments/assets/a8ebbc13-bdc4-44c0-bf30-99c9a8b80c03" />
+<img width="40%" height="40%" alt="schema_passerelle" src="https://github.com/user-attachments/assets/a8ebbc13-bdc4-44c0-bf30-99c9a8b80c03" />
 # Alimentation
 L’alimentation des nœuds capteurs est assurée par une batterie lithium-ion 18650 associée à un module Battery Expansion Shield 18650 V3.
 Ce shield permet à la fois l’alimentation du microcontrôleur ESP32 et la gestion de la charge de la batterie.
