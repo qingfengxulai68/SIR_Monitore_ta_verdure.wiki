@@ -1,8 +1,8 @@
-# 5. Protocole de communication
+# 8. Protocole de communication
 
 Ce chapitre détaille les spécificités techniques des échanges de données entre les nœuds capteurs et la gateway, garantissant une transmission robuste et une consommation énergétique minimale.
 
-## 5.1. Topologie du réseau
+## 8.1. Topologie du réseau
 
 Le système utilise une **topologie en étoile**, optimisée pour la collecte de données environnementales.
 
@@ -10,14 +10,14 @@ Le système utilise une **topologie en étoile**, optimisée pour la collecte de
 * **Gateway (Passerelle) :** un ESP32 central configuré en mode récepteur. Il écoute les messages entrants, valide l'intégrité des trames et les transmet au Raspberry Pi via une liaison série (UART).
 <img width="480" height="310" alt="topologie esp-now" src="https://github.com/user-attachments/assets/08ff73bd-5840-48b5-9450-69bbff61130c" />
 
-## 5.2. Détails techniques ESP-NOW
+## 8.2. Détails techniques ESP-NOW
 
 Le protocole **ESP-NOW** a été choisi pour remplacer le Wi-Fi traditionnel pour plusieurs raisons :
 1.  **Vitesse :** connexion quasi instantanée (pas de handshake TCP/IP ou d'attribution IP).
 2.  **Consommation :** réduction drastique du temps d'éveil de la radio.
 3.  **Indépendance :** le système fonctionne sans routeur Wi-Fi, les appareils communiquent directement via leurs adresses MAC.
 
-## 5.3. Structure de la trame
+## 8.3. Structure de la trame
 
 Pour optimiser l'occupation spectrale et la mémoire, les données sont transmises via une structure binaire compacte. L'utilisation de types de données de taille fixe permet de supprimer toute ambiguïté lors de la désérialisation par la Gateway.
 
