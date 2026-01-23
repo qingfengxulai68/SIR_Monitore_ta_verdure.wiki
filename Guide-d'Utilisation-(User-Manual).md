@@ -17,8 +17,8 @@ Cliquez sur l’icône verte **Add** en haut à droite.
 
 3. Saisir les informations de la plante
 
-   - Entrez le nom de la plante.  
-   - Choisissez le module utilisé par cette plante.
+- Entrez le nom de la plante.  
+- Choisissez le module utilisé par cette plante.
 
 4. Définir les seuils des capteurs
 
@@ -55,7 +55,7 @@ Changez les seuils minimum et maximum pour les capteurs suivants :
 # Paramètres d'apparence
 Cliquez sur l'icône utilisateur en bas à gauche de la page, sélectionnez **Settings**, puis dans la fenêtre qui s'ouvre, cliquez sur **Appearance**. Vous pouvez choisir un thème Light (blanc), Dark (noir) ou System (identique aux réglages de votre système).
 
-# Configuration des notifications : activer les alertes Discord et Mail
+# Configuration des notifications : activer les alertes Discord et Gmail
 
 Cliquez sur l’icône utilisateur en bas à gauche de la page, sélectionnez **Settings**, puis, dans la fenêtre qui s’ouvre, cliquez sur **Alerts**.
 
