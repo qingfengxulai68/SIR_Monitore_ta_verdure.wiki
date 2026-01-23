@@ -5,7 +5,7 @@ Le cœur du système d'alerte est intégré au script Python exécuté sur le Ra
 2. Vérification de l'activation : Il vérifie dans la table Settings si le système d'alerte est globalement activé (_alerts_enabled_ = true).
 3. Comparaison : Si une mesure sort de la plage définie (ex: humidité sol < _min_soil_moist_), une procédure d'alerte est déclenchée.
 
-Quand le Raspberry Pi ne reçoit pas de données d'un capteur dans 180 secondes à partir de _last_seen_ qui est mise à jour chaque réception réussie, ce capteur est "mort" et la procédure d'alerte est aussi déclenchée.
+Quand le Raspberry Pi ne reçoit pas de données d'un capteur dans 90 secondes à partir de _last_seen_ qui est mise à jour chaque réception réussie, ce capteur est "mort" et la procédure d'alerte est aussi déclenchée.
 
 Les préférences (URL du webhook, adresse e-mail, états d'activation) sont persistées dans la table _Settings_ de la base de données.
 
