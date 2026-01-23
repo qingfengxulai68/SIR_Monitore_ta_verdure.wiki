@@ -27,7 +27,7 @@ Le Battery Shield intègre un circuit de protection et de recharge, permettant d
 Un interrupteur physique est également présent sur le module, facilitant la mise sous tension et l’arrêt manuel du système, ce qui est particulièrement utile lors des phases de déploiement et de maintenance.
 
 Dans notre architecture, cette solution d’alimentation est utilisée exclusivement pour les nœuds capteurs basés sur l’ESP32.
-Le Raspberry Pi 3, en raison de ses besoins énergétiques plus élevés et de son fonctionnement continu, est alimenté est alimenté via un ordinateur.
+Le Raspberry Pi 3, en raison de ses besoins énergétiques plus élevés et de son fonctionnement continu, est alimenté est alimenté via un ordinateur ou par une prise secteur.
 
 Afin de réduire la consommation énergétique et d’augmenter l’autonomie des nœuds capteurs, nous avons implémenté le mode Deep Sleep de l’ESP32, comme détaillé dans la section 3.4.
 Le fonctionnement est cyclique : l’ESP32 se réveille, lit les valeurs de ses capteurs, transmet les données, configure un timer de réveil, puis entre en mode Deep Sleep.
