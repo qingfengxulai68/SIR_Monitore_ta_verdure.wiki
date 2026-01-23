@@ -1,6 +1,8 @@
 # Liste de matériels
 Le tableau ci-dessous récapitule les principaux composants matériels utilisés dans notre projet. 
-<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8b1f8a77-2773-4970-8a22-1d097fdc3b79" />
+<p align="center">
+   <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8b1f8a77-2773-4970-8a22-1d097fdc3b79" />
+</p>
 # Câblage
 ## Schéma du Nœud Capteur
 Le schéma ci-dessous illustre le câblage du nœud capteur basé sur un ESP32.
